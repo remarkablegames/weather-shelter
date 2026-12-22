@@ -17,7 +17,7 @@
   "homepage": "https://remarkablegames.org/weather-shelter/",
   "dependencies": {
     "phaser": "4.3.0",
-    "phaser-jsx": "1.0.6"
+    "phaser-jsx": "1.1.0"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
